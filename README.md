@@ -71,7 +71,6 @@ Implicit finite volumes on a grid that stretches with the fracture, solved by Ne
 
 ## References
 
-Check these against the original sources before citing them.
 
 1. Perkins, T.K., Kern, L.R. (1961). Widths of Hydraulic Fractures. JPT 13(9), 937-949.
 2. Nordgren, R.P. (1972). Propagation of a Vertical Hydraulic Fracture. SPEJ 12(4), 306-314.
